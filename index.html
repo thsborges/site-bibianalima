@@ -24,7 +24,9 @@
                     <span class="branddesc">Biomedicina Estética</span>
                 </span>
             </a>
-            <button class="menu" id="menu" aria-expanded="false" aria-controls="navigation">Menu</button>
+            <button class="menu" id="menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="navigation">
+                <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+            </button>
             <nav id="navigation" aria-label="Navegação principal">
                 <a href="#sobre">Sobre</a>
                 <a href="#atendimento">Atendimento</a>
@@ -42,11 +44,11 @@
             <div class="wrap hero-grid">
                 <div class="hero-copy">
                     <div class="eyebrow">Harmonização facial e corporal</div>
-                    <h1>Rejuvenescer sem perder <em>quem você é.</em></h1>
-                    <p>Harmonização facial e corporal que alia ciência, tecnologia e sensibilidade estética para valorizar sua beleza em diferentes fases da vida.</p>
+                    <h1>Rejuvenescer sem perder quem você é.</h1>
+                    <p style="font-size: clamp(1.125rem, 1.35vw, 1.25rem); line-height: 1.45; font-weight: 500;">Harmonização facial e corporal com ciência, tecnologia e respeito à sua individualidade.</p>
+                    <p style="font-size: 0.95rem; line-height: 1.75; max-width: 42rem;">A sua beleza tem características únicas. A sua história também. Para a Dra. Bibiana Lima, a verdadeira estética não transforma quem você é, mas realça o que tem de melhor.</p>
                     <div class="hero-actions">
                         <a href="#contato" class="button">Agende sua avaliação</a>
-                        <a href="#protocolo" class="button outline">Conheça o protocolo</a>
                     </div>
                 </div>
                 <div>
@@ -58,31 +60,25 @@
             </div>
         </section>
 
-        <!-- Diferenciais do atendimento -->
-        <div class="strip">
-            <div class="wrap">
-                <span><b>Ciência</b> e tecnologia</span>
-                <span><b>Naturalidade</b> em cada detalhe</span>
-                <span><b>Cuidado</b> individualizado</span>
-            </div>
-        </div>
+        <!-- Principais áreas de atuação -->
+        <section class="strip" aria-label="Principais áreas de atuação">
+            <ul class="wrap strip-list">
+                <li>Harmonização Facial</li>
+                <li>Harmonização Corporal</li>
+                <li>Método Bibiana Lima</li>
+            </ul>
+        </section>
 
         <!-- Sobre a Dra. Bibiana Lima -->
         <section class="section" id="sobre">
             <div class="wrap about">
                 <div>
-                    <div class="photo">
-                        <img src="assets/clinic.png" alt="Ambiente de clínica estética, imagem ilustrativa">
-                    </div>
-                    <p class="image-label">Imagem ilustrativa do ambiente</p>
-                </div>
-                <div>
                     <div class="eyebrow">Conheça a profissional</div>
                     <h2>Dra. Bibiana Lima</h2>
                     <div class="credential">Biomédica Esteta · CRBM 32.895</div>
-                    <p>Biomédica esteta, pós-graduada em Estética e Biofotônica, com formação em harmonização facial, incluindo o MAC Gold com o Dr. Igor Alves, tecnologias estéticas avançadas e harmonização corporal.</p>
-                    <p>Comprometida com o aprimoramento profissional e a constante atualização científica, participa de congressos nacionais e internacionais, entre eles o AMWC, em Dubai, em 2026.</p>
-                    <p>Sua atuação alia conhecimento, experiência e sensibilidade estética na construção de tratamentos personalizados.</p>
+                    <p>Biomédica esteta e pós-graduada em Estética e Biofotônica em São Paulo. A Dra. Bibiana Lima também possui especializações em harmonização facial, com destaque para o MAC Gold com o Dr. Igor Alves, além de formação em tecnologias estéticas avançadas e harmonização corporal de alta performance. Participa de congressos nacionais e internacionais, entre eles o AMWC, realizado em Dubai em 2026.</p>
+                    <p>Hoje, compartilha seu conhecimento e sua experiência por meio de protocolos personalizados, respeitando sempre a essência e as particularidades de cada paciente.</p>
+                    <p>O seu propósito é proporcionar uma experiência de cuidado que una ciência, tecnologia, sensibilidade estética e respeito à identidade de cada pessoa.</p>
                     <a class="button outline" href="#protocolo">Conheça sua trajetória</a>
                 </div>
             </div>
@@ -93,24 +89,21 @@
             <div class="wrap">
                 <div class="values-intro">
                     <div>
-                        <div class="eyebrow">Filosofia de atendimento</div>
+                        <div class="eyebrow">O atendimento</div>
                         <h2>Uma estética pensada para você.</h2>
                     </div>
-                    <p>O atendimento começa com uma avaliação criteriosa e uma escuta atenta, permitindo a construção de um planejamento adequado às suas características e aos seus objetivos.</p>
+                    <p>Cada rosto e cada corpo contam uma história. Por isso, a doutora acredita que não existem tratamentos iguais para pessoas diferentes. A sua metodologia considera as características individuais, as necessidades estéticas e os objetivos de cada paciente para construir um planejamento personalizado.</p>
                 </div>
                 <div class="value-grid">
                     <article class="value">
-                        <span class="value-icon" aria-hidden="true">✳</span>
                         <h3>Naturalidade</h3>
                         <p>Resultados que expressam beleza e harmonia, sem excessos ou artificialidade.</p>
                     </article>
                     <article class="value">
-                        <span class="value-icon" aria-hidden="true">◎</span>
                         <h3>Individualidade</h3>
                         <p>Um planejamento exclusivo para cada paciente, elaborado de acordo com suas necessidades individuais.</p>
                     </article>
                     <article class="value">
-                        <span class="value-icon" aria-hidden="true">♡</span>
                         <h3>Acolhimento</h3>
                         <p>Atendimento acolhedor, baseado na escuta atenta e no respeito às expectativas de cada paciente.</p>
                     </article>
@@ -123,16 +116,14 @@
             <div class="wrap story-content">
                 <div>
                     <div class="eyebrow">Protocolo Bibiana Lima</div>
-                    <h2>Da experiência pessoal a uma <em>filosofia de cuidado.</em></h2>
-                    <div class="rule rule-light"></div>
-                    <p>Após emagrecer 37 quilos, a Dra. Bibiana Lima vivenciou as mudanças que acompanham uma transformação corporal expressiva. Além das conquistas pessoais, surgiram novas necessidades relacionadas à flacidez, à qualidade da pele e aos contornos corporais.</p>
-                    <p>Essa experiência inspirou a criação do Protocolo Bibiana Lima, uma abordagem autoral que reúne os métodos Uma Face e Um Só Corpo sob uma mesma filosofia de cuidado.</p>
-                    <a class="button light" href="#metodos">Conheça os métodos</a>
+                    <h2>Da experiência pessoal a uma filosofia de <em>cuidado.</em></h2>
+                    <p >Toda transformação tem uma história. Foi a partir de uma vivência real que surgiu uma nova forma de olhar para a estética.</p>
+                    <p>Após emagrecer 37 quilos, a Dra. Bibiana Lima sentiu na própria pele as mudanças e as novas necessidades que surgem após um processo expressivo de emagrecimento. Além das conquistas pessoais, percebeu novas demandas relacionadas à qualidade da pele, à flacidez e às mudanças nos contornos corporais.</p>
+                    <p><strong>E assim nasceu o Protocolo Bibiana Lima, reunindo o “Método Uma Face” e o “Método Um Só Corpo”.</strong></p>
+                    <p>O Método Bibiana Lima é uma assinatura autoral de planejamento estético que reúne a harmonização facial e/ou corporal sob uma mesma filosofia de cuidado. Seu objetivo é valorizar a beleza individual, sem descaracterizar quem cada pessoa é.</p>
+                    <p>A partir de uma avaliação individualizada, são identificadas as possibilidades de tratamento e os recursos que integrarão seu planejamento exclusivo.</p>
+                    <p class="story-highlight"><strong>Um olhar integrado para o rosto e o corpo</strong></p>
                 </div>
-                <aside>
-                    <div class="story-number">37 kg</div>
-                    <div class="story-caption">Uma transformação pessoal que inspirou um novo olhar sobre a estética.</div>
-                </aside>
             </div>
         </section>
 
@@ -341,14 +332,46 @@
         menu.addEventListener('click', () => {
             const open = nav.classList.toggle('open');
             menu.setAttribute('aria-expanded', String(open));
+            menu.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
         });
 
         nav.querySelectorAll('a').forEach(a => {
             a.addEventListener('click', () => {
                 nav.classList.remove('open');
                 menu.setAttribute('aria-expanded', 'false');
+                menu.setAttribute('aria-label', 'Abrir menu');
             });
         });
+
+        // Entrada sutil dos conteúdos e estado do cabeçalho durante a rolagem
+        const revealItems = document.querySelectorAll(
+            '.hero-copy, .hero-grid > div:last-child, .about > div, .values-intro > *, .value, .story-content > *, .method, .faq-grid > *, .contact-inner > *'
+        );
+
+        if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            revealItems.forEach((item, index) => {
+                item.classList.add('reveal');
+                item.style.setProperty('--reveal-delay', `${index % 3 * 100}ms`);
+            });
+
+            document.documentElement.classList.add('motion-ready');
+
+            const revealObserver = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+            revealItems.forEach(item => revealObserver.observe(item));
+        }
+
+        const header = document.querySelector('header');
+        const updateHeader = () => header.classList.toggle('is-scrolled', window.scrollY > 16);
+        updateHeader();
+        window.addEventListener('scroll', updateHeader, { passive: true });
 
         // Janela de agendamento
         const modal = document.getElementById('booking');
