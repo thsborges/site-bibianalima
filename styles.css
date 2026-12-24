@@ -117,6 +117,11 @@ p {
     background: #76343b;
 }
 
+.button.booking-button {
+    background: #782E00;
+    border-color: #782E00;
+}
+
 .button.outline {
     background: transparent;
     color: var(--wine);
@@ -151,7 +156,7 @@ header {
     position: sticky;
     top: 0;
     z-index: 9;
-    background: var(--cream);
+    background: #EBE3D1;
     border-bottom: 1px solid var(--line);
 }
 
@@ -263,30 +268,32 @@ nav a:hover {
 .intro-copy {
     position: absolute;
     top: 50%;
-    left: clamp(32px, 7vw, 112px);
+    left: max(50px, calc((100% - 1220px) / 2));
     max-width: min(58vw, 780px);
+    font-size: 4rem;
     transform: translateY(-50%);
 }
 
 .intro-name {
     display: flex;
     align-items: baseline;
-    gap: clamp(10px, 1.2vw, 18px);
+    gap: .21875em;
     margin: 0;
     color: #F3E9DF;
     font-family: var(--serif);
-    font-size: clamp(2.25rem, 4.8vw, 4rem);
+    font-size: 1em;
     font-weight: 400;
     line-height: 1;
     white-space: nowrap;
 }
 
 .intro-monogram {
-    font-size: 1.15em;
+    font-size: 0.50em;
+    letter-spacing: -0.10em;
 }
 
-.intro-name .intro-line:last-child {
-    font-size: .75em;
+.intro-title {
+    font-size: .50em;
 }
 
 .intro-tagline {
@@ -294,9 +301,9 @@ nav a:hover {
     margin: 14px 0 0;
     color: #F3E9DF;
     font-family: var(--sans);
-    font-size: clamp(.72rem, 1vw, .88rem);
-    font-weight: 400;
-    line-height: 1.7;
+    font-size: .43em;
+    font-weight: 100;
+    line-height: 1.5;
     letter-spacing: .08em;
     clip-path: inset(0 0 100%);
     opacity: 0;
@@ -327,6 +334,7 @@ nav a:hover {
 
 .hero {
     padding: 45px 0 52px;
+    background: #EBE3D1;
 }
 
 .hero-grid {
@@ -338,14 +346,15 @@ nav a:hover {
 
 .hero-copy {
     padding: 38px 0 45px;
+    order: 1;
 }
 
-.hero h1 {
+.hero h2 {
     color: var(--wine);
     max-width: 670px;
 }
 
-.hero h1 em {
+.hero h2 em {
     display: block;
     font-weight: 400;
 }
@@ -370,7 +379,7 @@ nav a:hover {
 }
 
 .hero-image {
-    aspect-ratio: 1;
+    aspect-ratio: 4 / 5;
     height: auto;
     position: relative;
     background: var(--sand);
@@ -379,7 +388,7 @@ nav a:hover {
 }
 
 .hero-image img {
-    object-position: 54% 42%;
+    object-position: center;
 }
 
 .image-label {
@@ -426,6 +435,10 @@ nav a:hover {
 
 /* Sobre a Dra. Bibiana Lima */
 
+#sobre {
+    background: #EBE3D1;
+}
+
 .about {
     display: block;
     max-width: 900px;
@@ -447,33 +460,26 @@ nav a:hover {
     margin-top: 15px;
 }
 
-.about .button {
-    margin-top: 24px;
+.about-link {
+    display: table;
+    margin: 8px 0 16px auto;
+    color: var(--taupe);
+    font-size: .875rem;
+    font-weight: 400;
+}
+
+.about-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
 }
 
 /* Filosofia e valores do atendimento */
-
-.values {
-    background: var(--paper);
-    border-block: 1px solid var(--line);
-}
-
-.values-intro {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: end;
-    gap: 70px;
-    margin-bottom: 42px;
-}
-
-.values h2 {
-    color: var(--wine);
-}
 
 .value-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 16px;
+    margin-top: 32px;
 }
 
 .value {
@@ -483,16 +489,17 @@ nav a:hover {
     border: 1px solid var(--line);
     background: var(--cream);
     overflow: hidden;
+    text-align: center;
 }
 
 .value h3 {
     color: var(--wine);
     margin: 0 0 10px;
-    font-size: 1.6rem;
+    font-size: 1.5rem;
 }
 
 .value p {
-    font-size: .9rem;
+    font-size: .85rem;
     line-height: 1.65;
 }
 
@@ -535,142 +542,117 @@ nav a:hover {
     color: var(--wine);
 }
 
-/* Métodos Uma Face e Um Só Corpo */
-
-.methods-head {
-    max-width: 770px;
-    margin: 0 auto 45px;
-    text-align: center;
-}
-
-.methods-head h2 {
-    color: var(--wine);
-    margin-bottom: 15px;
-}
-
-.methods {
+.protocol-cards {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 25px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 40px;
 }
 
-.method {
-    background: var(--paper);
+.protocol-card {
     border: 1px solid var(--line);
+    background: var(--cream);
+    transition: transform .35s ease, box-shadow .35s ease;
 }
 
-.method-photo {
-    height: 300px;
-    background: var(--sand);
+.protocol-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgb(32 25 23 / 8%);
+}
+
+.protocol-card-image {
+    position: relative;
+    aspect-ratio: 8 / 5;
     overflow: hidden;
+    background: var(--sand);
 }
 
-.method-photo img {
-    transition: transform .5s;
+.protocol-card-image img {
+    object-position: center 35%;
+    transition: transform .6s ease;
 }
 
-.method:hover img {
+.protocol-card:hover img {
     transform: scale(1.035);
 }
 
-.method-body {
-    padding: 32px;
-}
-
-.method h3 {
-    color: var(--wine);
-    margin: 0 0 10px;
-}
-
-.method .phrase {
-    font-weight: 600;
+.protocol-card-image span {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    padding: 3px 7px;
     color: var(--ink);
-    font-size: .9rem;
+    background: rgb(250 246 241 / 90%);
+    font-size: .6rem;
+    line-height: 1.4;
+}
+
+.protocol-card-body {
+    padding: 24px;
+}
+
+.protocol-card-body .eyebrow {
     margin-bottom: 10px;
 }
 
-.method .button {
-    margin-top: 24px;
-}
-
-.method .eyebrow {
-    margin-bottom: 8px;
-}
-
-.method .image-label {
-    padding: 0 12px;
-    margin-top: 5px;
-}
-
-/* Tratamentos e perguntas frequentes */
-
-.treatments {
-    background: var(--sand);
-}
-
-.treatments h2 {
-    color: var(--wine);
-    margin-bottom: 15px;
-}
-
-.t-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: end;
-    gap: 22px;
-    margin-bottom: 32px;
-}
-
-.tabs {
-    display: flex;
-    gap: 6px;
-    border: 1px solid #c8b7a8;
-    padding: 4px;
-    border-radius: 3px;
-}
-
-.tab {
-    background: transparent;
-    border: 0;
-    color: var(--wine);
-    padding: 10px 19px;
-    font-weight: 600;
-    font-size: .85rem;
-    border-radius: 2px;
-}
-
-.tab[aria-selected=true] {
-    background: var(--wine);
-    color: white;
-}
-
-.t-list {
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap: 12px;
-}
-
-.t-item {
-    min-height: 155px;
-    background: var(--paper);
-    padding: 24px;
-    border: 1px solid #d7cbbf;
-}
-
-.t-item h3 {
-    font-size: 1.8rem;
-    color: var(--wine);
+.protocol-card h3 {
     margin-bottom: 12px;
+    color: var(--wine);
 }
 
-.t-item p {
-    font-size: .89rem;
-    line-height: 1.6;
+.protocol-card p {
+    margin: 0;
+    font-size: .9rem;
+    line-height: 1.65;
 }
 
-.t-note {
-    font-size: .8rem;
-    margin-top: 18px;
+/* Procedimentos individualizados */
+
+.procedures-content {
+    max-width: 900px;
+}
+
+.procedures h2 {
+    color: var(--wine);
+}
+
+.procedure-cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-top: 32px;
+}
+
+.procedure-image {
+    display: grid;
+    place-items: center;
+}
+
+.procedure-image span {
+    position: static;
+    color: var(--muted);
+    background: transparent;
+    font-size: .75rem;
+}
+
+.procedure-cards h3 {
+    font-size: clamp(1.4rem, 2vw, 1.8rem);
+    overflow-wrap: anywhere;
+}
+
+.procedures-link {
+    display: table;
+    margin: 28px 0 0 auto;
+    color: var(--taupe);
+    font-size: .875rem;
+}
+
+.procedures-link span {
+    color: var(--muted);
+}
+
+/* Perguntas frequentes */
+
+.faq {
+    background: #EBE3D1;
 }
 
 .faq h2 {
@@ -722,7 +704,7 @@ nav a:hover {
 /* Agendamento e contato */
 
 .contact {
-    background: var(--sand);
+    background: var(--cream);
     padding: 76px 0;
 }
 
@@ -828,6 +810,10 @@ dialog p {
         width: calc(100% - 64px);
     }
 
+    .intro-copy {
+        left: 32px;
+    }
+
     .nav {
         gap: 24px;
     }
@@ -863,31 +849,44 @@ dialog p {
 
     .nav {
         min-height: 69px;
+        gap: 6px;
+    }
+
+    .nav .monogram {
+        display: none;
     }
 
     .brandname {
-        font-size: 1.37rem;
+        font-size: 1.1rem;
     }
 
     .branddesc {
-        font-size: .58rem;
+        font-size: .5rem;
+    }
+
+    .nav>.button {
+        display: inline-flex;
+        min-width: 0;
+        min-height: 44px;
+        margin-left: auto;
+        padding: 6px 5px;
+        font-size: .65rem;
+        text-align: center;
     }
 
     .menu {
         display: grid;
         width: 44px;
         height: 44px;
+        flex: 0 0 44px;
         place-items: center;
-        border: 1px solid #cbbeb2;
-        border-radius: 50%;
-        transition: color .3s ease, background-color .3s ease, border-color .3s ease, transform .3s ease;
+        border: 0;
+        transition: color .3s ease, transform .3s ease;
     }
 
     .menu:hover,
     .menu[aria-expanded="true"] {
-        color: var(--cream);
-        background: var(--wine);
-        border-color: var(--wine);
+        color: #76343b;
     }
 
     .menu:active {
@@ -935,25 +934,21 @@ dialog p {
 
     .intro-picture img {
         object-position: center center;
+        transform: scale(1.1);
+        transform-origin: center bottom;
     }
 
     .intro-copy {
         top: auto;
-        bottom: clamp(56px, 10svh, 96px);
+        bottom: clamp(80px, 13svh, 120px);
         left: 7vw;
-        transform: none;
+        transform: translateY(-100%);
         max-width: 86vw;
-    }
-
-    .intro-name {
-        gap: clamp(8px, 2.5vw, 14px);
-        font-size: clamp(1.8rem, 7vw, 2.6rem);
+        font-size: clamp(2rem, 9vw, 4rem);
     }
 
     .intro-tagline {
         margin-top: 11px;
-        font-size: clamp(.7rem, 3vw, .85rem);
-        letter-spacing: .06em;
     }
 
     .hero-grid {
@@ -963,9 +958,10 @@ dialog p {
 
     .hero-copy {
         padding: 25px 0 12px;
+        order: 0;
     }
 
-    .hero h1 {
+    .hero h2 {
         font-size: clamp(1.6rem, 6.5vw, 2.6rem);
     }
 
@@ -975,7 +971,6 @@ dialog p {
     }
 
     .hero-image {
-        aspect-ratio: 1;
         height: auto;
         max-height: none;
         border-radius: 2px;
@@ -995,13 +990,9 @@ dialog p {
         padding: 58px 0;
     }
 
-    .values-intro, .methods, .faq-grid {
+    .faq-grid {
         grid-template-columns: 1fr;
         gap: 28px;
-    }
-
-    .values-intro {
-        margin-bottom: 25px;
     }
 
     .value-grid {
@@ -1014,43 +1005,16 @@ dialog p {
     }
 
     .value h3 {
-        font-size: 1.45rem;
+        font-size: 1.35rem;
     }
 
-    .methods-head {
-        margin-bottom: 28px;
+    .protocol-cards {
+        grid-template-columns: 1fr;
+        gap: 18px;
     }
 
-    .method-photo {
-        height: 240px;
-    }
-
-    .method-body {
-        padding: 24px;
-    }
-
-    .t-head {
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    .t-list {
-        grid-template-columns: 1fr 1fr;
-        gap: 8px;
-    }
-
-    .t-item {
-        padding: 16px;
-        min-height: 145px;
-    }
-
-    .t-item h3 {
-        font-size: 1.55rem;
-    }
-
-    .t-item p {
-        font-size: .83rem;
+    .procedure-cards {
+        grid-template-columns: 1fr;
     }
 
     .faq-grid {
@@ -1088,10 +1052,6 @@ dialog p {
         font-size: .75rem;
     }
 
-    .t-list {
-        grid-template-columns: 1fr;
-    }
-
     .hero-actions .button {
         width: 100%;
     }
@@ -1125,15 +1085,11 @@ h1, h2, h3 {
     font-optical-sizing: none;
 }
 
-.hero h1 em, .story h2 em {
+.hero h2 em, .story h2 em {
     font-weight: 500;
 }
 
 /* Estilos específicos anteriormente aplicados diretamente no HTML */
-
-.method-photo-image {
-    object-position: 50% 35%;
-}
 
 .footer-registration {
     margin-top: 18px;
@@ -1147,7 +1103,6 @@ header {
 }
 
 header.is-scrolled {
-    background: rgb(250 246 241 / 92%);
     border-color: transparent;
     box-shadow: 0 8px 28px rgb(32 25 23 / 8%);
     backdrop-filter: blur(14px);
@@ -1230,8 +1185,6 @@ header nav a:focus-visible::after {
 }
 
 .value,
-.method,
-.t-item,
 .faq details {
     transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
 }
@@ -1259,22 +1212,6 @@ header nav a:focus-visible::after {
 
 .value:hover::before {
     width: calc(100% - 52px);
-}
-
-.method {
-    transition: transform .4s cubic-bezier(.2,.7,.2,1), box-shadow .4s ease, border-color .3s ease;
-}
-
-.method:hover {
-    transform: translateY(-6px);
-    border-color: #c8b7a8;
-    box-shadow: 0 18px 38px rgb(32 25 23 / 9%);
-}
-
-.t-item:hover {
-    transform: translateY(-4px);
-    border-color: #b89e89;
-    box-shadow: 0 12px 26px rgb(32 25 23 / 8%);
 }
 
 .faq details[open] {
@@ -1306,20 +1243,6 @@ header nav a:focus-visible::after {
     position: relative;
 }
 
-.t-item {
-    animation: item-appear .35s ease both;
-}
-
-@keyframes item-appear {
-    from {
-        opacity: 0;
-    }
-
-    to {
-        opacity: 1;
-    }
-}
-
 .motion-ready .reveal {
     opacity: 0;
     transform: translateY(22px);
@@ -1348,7 +1271,9 @@ header nav a:focus-visible::after {
         width: 38px;
     }
 
-    .t-item {
-        animation: none;
+    .protocol-card:hover,
+    .protocol-card:hover img {
+        transform: none;
     }
+
 }

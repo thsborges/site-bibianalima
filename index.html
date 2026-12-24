@@ -9,7 +9,7 @@
     <title>Dra. Bibiana Lima | Biomedicina Estética</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;1,500&family=Montserrat:wght@100;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 
@@ -24,17 +24,15 @@
                     <span class="branddesc">Biomedicina Estética</span>
                 </span>
             </a>
+            <nav id="navigation" aria-label="Navegação principal">
+                <a href="#sobre">Sobre</a>
+                <a href="#protocolo">Protocolo Bibiana Lima</a>
+                <a href="#contato">Contato</a>
+            </nav>
+            <a class="button booking-button" href="#contato">Agende sua avaliação</a>
             <button class="menu" id="menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="navigation">
                 <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
             </button>
-            <nav id="navigation" aria-label="Navegação principal">
-                <a href="#sobre">Sobre</a>
-                <a href="#atendimento">Atendimento</a>
-                <a href="#protocolo">Protocolo Bibiana Lima</a>
-                <a href="#tratamentos">Tratamentos</a>
-                <a href="#contato">Contato</a>
-            </nav>
-            <a class="button" href="#contato">Agende sua avaliação</a>
         </div>
     </header>
 
@@ -42,14 +40,14 @@
         <section class="intro" aria-label="Apresentação da Dra. Bibiana Lima">
             <picture class="intro-picture">
                 <source media="(max-width: 760px)" srcset="assets/Retrato%20elegante%20em%20est%C3%BAdio%20bord%C3%B4.png">
-                <img src="assets/Retrato%20sofisticado%20em%20fundo%20vinho%20profundo-1.png" alt="Dra. Bibiana Lima em retrato editorial" fetchpriority="high">
+                <img src="assets\herodsk.png" alt="Dra. Bibiana Lima em retrato editorial" fetchpriority="high">
             </picture>
             <div class="intro-copy">
-                <p class="intro-name">
-                    <span class="intro-line intro-monogram">BL</span>
-                    <span class="intro-line">Dra. Bibiana Lima</span>
-                </p>
-                <p class="intro-tagline">Rejuvenescer sem perder quem você é.</p>
+                <div class="intro-name">
+                    <span class="intro-line intro-monogram" aria-hidden="true">BL &#124;</span>
+                    <h1 class="intro-line intro-title">Dra. Bibiana Lima</h1>
+                </div>
+                <p class="intro-tagline">Rejuvenescer sem perder<br> quem você é.</p>
             </div>
         </section>
 
@@ -58,18 +56,16 @@
             <div class="wrap hero-grid">
                 <div class="hero-copy">
                     <div class="eyebrow">Harmonização facial e corporal</div>
-                    <h1>Rejuvenescer sem perder quem você é.</h1>
-                    <p style="font-size: clamp(1.125rem, 1.35vw, 1.25rem); line-height: 1.45; font-weight: 500;">Harmonização facial e corporal com ciência, tecnologia e respeito à sua individualidade.</p>
-                    <p style="font-size: 0.95rem; line-height: 1.75; max-width: 42rem;">A sua beleza tem características únicas. A sua história também. Para a Dra. Bibiana Lima, a verdadeira estética não transforma quem você é, mas realça o que tem de melhor.</p>
+                    <h2>Harmonização com ciência, tecnologia e respeito à sua individualidade.</h2>
+                    <p>A sua beleza tem características únicas. A sua história também. Para a Dra. Bibiana Lima, a verdadeira estética não transforma quem você é, mas realça o que tem de melhor.</p>
                     <div class="hero-actions">
-                        <a href="#contato" class="button">Agende sua avaliação</a>
+                        <a href="#contato" class="button booking-button">Agende sua avaliação</a>
                     </div>
                 </div>
                 <div>
                     <div class="hero-image">
-                        <img src="assets/hero.png" alt="Retrato ilustrativo de uma mulher adulta, com expressão natural e serena" fetchpriority="high">
+                        <img src="assets/hero2.png" alt="Retrato de uma mulher de branco com os braços cruzados" fetchpriority="high">
                     </div>
-                    <p class="image-label">Imagem ilustrativa</p>
                 </div>
             </div>
         </section>
@@ -93,34 +89,23 @@
                     <p>Biomédica esteta e pós-graduada em Estética e Biofotônica em São Paulo. A Dra. Bibiana Lima também possui especializações em harmonização facial, com destaque para o MAC Gold com o Dr. Igor Alves, além de formação em tecnologias estéticas avançadas e harmonização corporal de alta performance. Participa de congressos nacionais e internacionais, entre eles o AMWC, realizado em Dubai em 2026.</p>
                     <p>Hoje, compartilha seu conhecimento e sua experiência por meio de protocolos personalizados, respeitando sempre a essência e as particularidades de cada paciente.</p>
                     <p>O seu propósito é proporcionar uma experiência de cuidado que una ciência, tecnologia, sensibilidade estética e respeito à identidade de cada pessoa.</p>
-                    <a class="button outline" href="#protocolo">Conheça sua trajetória</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Filosofia de atendimento -->
-        <section class="section values" id="atendimento">
-            <div class="wrap">
-                <div class="values-intro">
-                    <div>
-                        <div class="eyebrow">O atendimento</div>
-                        <h2>Uma estética pensada para você.</h2>
-                    </div>
-                    <p>Cada rosto e cada corpo contam uma história. Por isso, a doutora acredita que não existem tratamentos iguais para pessoas diferentes. A sua metodologia considera as características individuais, as necessidades estéticas e os objetivos de cada paciente para construir um planejamento personalizado.</p>
-                </div>
-                <div class="value-grid">
+                    <p><strong>"Uma estética pensada para você."</strong></p>
+                    <p>Para a Dra. Bibiana Lima, cada rosto e cada corpo contam uma história. Por isso, desenvolve tratamentos personalizados, respeitando as características, necessidades e objetivos de cada paciente.</p>
+                    <a class="about-link" href="#protocolo">Conheça sua trajetória <span aria-hidden="true">→</span></a>
+                    <div class="value-grid">
                     <article class="value">
                         <h3>Naturalidade</h3>
                         <p>Resultados que expressam beleza e harmonia, sem excessos ou artificialidade.</p>
                     </article>
                     <article class="value">
-                        <h3>Individualidade</h3>
-                        <p>Um planejamento exclusivo para cada paciente, elaborado de acordo com suas necessidades individuais.</p>
+                        <h3>Planejamento</h3>
+                        <p>Um planejamento exclusivo, elaborado de acordo com as necessidades de cada paciente.</p>
                     </article>
                     <article class="value">
                         <h3>Acolhimento</h3>
-                        <p>Atendimento acolhedor, baseado na escuta atenta e no respeito às expectativas de cada paciente.</p>
+                        <p>Atendimento acolhedor, baseado na escuta atenta e no respeito.</p>
                     </article>
+                </div> <!-- .value-grid -->                    
                 </div>
             </div>
         </section>
@@ -129,73 +114,173 @@
         <section class="section story" id="protocolo">
             <div class="wrap story-content">
                 <div>
-                    <div class="eyebrow">Protocolo Bibiana Lima</div>
+                    <div class="eyebrow">Método Bibiana Lima</div>
                     <h2>Da experiência pessoal a uma filosofia de <em>cuidado.</em></h2>
                     <p >Toda transformação tem uma história. Foi a partir de uma vivência real que surgiu uma nova forma de olhar para a estética.</p>
                     <p>Após emagrecer 37 quilos, a Dra. Bibiana Lima sentiu na própria pele as mudanças e as novas necessidades que surgem após um processo expressivo de emagrecimento. Além das conquistas pessoais, percebeu novas demandas relacionadas à qualidade da pele, à flacidez e às mudanças nos contornos corporais.</p>
-                    <p><strong>E assim nasceu o Protocolo Bibiana Lima, reunindo o “Método Uma Face” e o “Método Um Só Corpo”.</strong></p>
-                    <p>O Método Bibiana Lima é uma assinatura autoral de planejamento estético que reúne a harmonização facial e/ou corporal sob uma mesma filosofia de cuidado. Seu objetivo é valorizar a beleza individual, sem descaracterizar quem cada pessoa é.</p>
+                    <p><strong>Assim nasceu o Método Bibiana Lima, reunindo a técnica profissional com a sensibilidade da vivência pessoal.</strong></p>
+                    <p>O Método Bibiana Lima é um protocolo exclusivo de planejamento estético. Reúne procedimentos de estética com tecnologia avançada, pautados pela indicação profissional. Seu objetivo é valorizar a beleza individual, sem descaracterizar quem cada pessoa é.</p>
                     <p>A partir de uma avaliação individualizada, são identificadas as possibilidades de tratamento e os recursos que integrarão seu planejamento exclusivo.</p>
+                    <p>E não se restringe apenas ao rosto. O Método Bibiana Lima contempla a harmonização <strong>facial</strong> e <strong>corporal</strong> sob uma mesma filosofia de cuidado.</p>
                     <p class="story-highlight"><strong>Um olhar integrado para o rosto e o corpo</strong></p>
                 </div>
-            </div>
-        </section>
-
-        <!-- Métodos Uma Face e Um Só Corpo -->
-        <section class="section" id="metodos">
-            <div class="wrap">
-                <div class="methods-head">
-                    <div class="eyebrow">Harmonização facial e corporal</div>
-                    <h2>Duas abordagens. Uma filosofia.</h2>
-                    <p>O planejamento de cada tratamento é construído a partir de uma avaliação individualizada.</p>
-                </div>
-                <div class="methods">
-                    <article class="method">
-                        <div class="method-photo">
-                            <img src="assets/hero.png" alt="Rosto de uma mulher adulta em retrato ilustrativo" class="method-photo-image" loading="lazy">
+                <div class="protocol-cards">
+                    <article class="protocol-card">
+                        <div class="protocol-card-image">
+                            <img src="assets/hero.png" alt="Retrato ilustrativo de uma mulher" loading="lazy">
+                            <span>Imagem ilustrativa</span>
                         </div>
-                        <p class="image-label">Imagem ilustrativa</p>
-                        <div class="method-body">
-                            <div class="eyebrow">Harmonização facial</div>
-                            <h3>Método Uma Face</h3>
-                            <p class="phrase">O equilíbrio está no conjunto.</p>
-                            <p>Uma abordagem que considera o rosto em sua totalidade, integrando possibilidades de tratamento para valorizar os traços, as proporções e a expressão individual.</p>
-                            <a href="#tratamentos" class="button outline" data-show="facial">Conheça os tratamentos faciais</a>
+                        <div class="protocol-card-body">
+                            <div class="eyebrow">Método Bibiana Lima</div>
+                            <h3>Uma Face</h3>
+                            <p>Um planejamento de harmonização facial que valoriza seus traços e respeita a individualidade do seu rosto.</p>
                         </div>
                     </article>
-                    <article class="method">
-                        <div class="method-photo">
-                            <img src="assets/body.png" alt="Imagem editorial ilustrativa de cuidado corporal" loading="lazy">
+                    <article class="protocol-card">
+                        <div class="protocol-card-image">
+                            <img src="assets/body.png" alt="Retrato ilustrativo de uma mulher sentada" loading="lazy">
+                            <span>Imagem ilustrativa</span>
                         </div>
-                        <p class="image-label">Imagem ilustrativa</p>
-                        <div class="method-body">
-                            <div class="eyebrow">Harmonização corporal</div>
-                            <h3>Método Um Só Corpo</h3>
-                            <p class="phrase">Um olhar integrado sobre as transformações do corpo.</p>
-                            <p>Planejamento estético que considera os contornos corporais, a firmeza e a qualidade da pele, respeitando a história de cada paciente.</p>
-                            <a href="#tratamentos" class="button outline" data-show="corporal">Conheça os tratamentos corporais</a>
+                        <div class="protocol-card-body">
+                            <div class="eyebrow">Método Bibiana Lima</div>
+                            <h3>Um Só Corpo</h3>
+                            <p>Um planejamento corporal personalizado que considera seus contornos, sua história e as características do seu corpo.</p>
                         </div>
                     </article>
                 </div>
             </div>
         </section>
 
-        <!-- Tratamentos faciais e corporais -->
-        <section class="section treatments" id="tratamentos">
-            <div class="wrap">
-                <div class="t-head">
-                    <div>
-                        <div class="eyebrow">Tratamentos</div>
-                        <h2>Possibilidades de cuidado.</h2>
-                        <p>Recursos selecionados de acordo com as necessidades de cada paciente.</p>
-                    </div>
-                    <div class="tabs" role="tablist" aria-label="Categoria dos tratamentos">
-                        <button class="tab" id="tab-facial" role="tab" aria-selected="true" aria-controls="t-panel" data-show="facial">Faciais</button>
-                        <button class="tab" id="tab-corporal" role="tab" aria-selected="false" aria-controls="t-panel" data-show="corporal">Corporais</button>
-                    </div>
+        <!-- Procedimentos individualizados -->
+        <section class="section procedures" id="procedimentos">
+            <div class="wrap procedures-content">
+                <div class="eyebrow">Procedimentos Individualizados</div>
+                <h2>Tratamentos Faciais</h2>
+                <div class="protocol-cards procedure-cards">
+                    <article class="protocol-card">
+                        <div class="protocol-card-image procedure-image" aria-hidden="true"><span>Imagem em breve</span></div>
+                        <div class="protocol-card-body">
+                            <h3>Uma Face</h3>
+                            <p>Um planejamento de harmonização facial que valoriza seus traços e respeita a individualidade do seu rosto.</p>
+                        </div>
+                    </article>
+                    <article class="protocol-card">
+                        <div class="protocol-card-image procedure-image" aria-hidden="true"><span>Imagem em breve</span></div>
+                        <div class="protocol-card-body">
+                            <h3>Harmonização Facial</h3>
+                            <p>Uma abordagem que enxerga o rosto como um todo, buscando equilíbrio natural entre proporções, contornos, volumes e qualidade da pele.</p>
+                        </div>
+                    </article>
+                    <article class="protocol-card">
+                        <div class="protocol-card-image procedure-image" aria-hidden="true"><span>Imagem em breve</span></div>
+                        <div class="protocol-card-body">
+                            <h3>Toxina botulínica</h3>
+                        </div>
+                    </article>
+                    <article class="protocol-card">
+                        <div class="protocol-card-image procedure-image" aria-hidden="true"><span>Imagem em breve</span></div>
+                        <div class="protocol-card-body">
+                            <h3>Preenchimento labial</h3>
+                            <p>Valorização dos lábios com equilíbrio e proporção.</p>
+                        </div>
+                    </article>
+                    <article class="protocol-card">
+                        <div class="protocol-card-image procedure-image" aria-hidden="true"><span>Imagem em breve</span></div>
+                        <div class="protocol-card-body">
+                            <h3>Rinomodelação</h3>
+                            <p>Harmonia no perfil facial.</p>
+                        </div>
+                    </article>
+                    <article class="protocol-card">
+                        <div class="protocol-card-image procedure-image" aria-hidden="true"><span>Imagem em breve</span></div>
+                        <div class="protocol-card-body">
+                            <h3>Bigode Chinês</h3>
+                            <p>Uma avaliação que considera o rosto como um todo.</p>
+                        </div>
+                    </article>
+                    <article class="protocol-card">
+                        <div class="protocol-card-image procedure-image" aria-hidden="true"><span>Imagem em breve</span></div>
+                        <div class="protocol-card-body">
+                            <h3>Bioestimuladores</h3>
+                        </div>
+                    </article>
+                    <article class="protocol-card">
+                        <div class="protocol-card-image procedure-image" aria-hidden="true"><span>Imagem em breve</span></div>
+                        <div class="protocol-card-body">
+                            <h3>Ultrassom microfocado</h3>
+                        </div>
+                    </article>
                 </div>
-                <div class="t-list" id="t-panel" role="tabpanel" aria-labelledby="tab-facial"></div>
-                <p class="t-note">A indicação dos procedimentos depende de avaliação profissional individualizada.</p>
+                <a class="procedures-link" role="link" aria-disabled="true">Ver todos os procedimentos <span>(em breve)</span></a>
+            </div>
+        </section>
+
+        <!-- Procedimentos corporais -->
+        <section class="section procedures" id="procedimentos-corporais">
+            <div class="wrap procedures-content">
+                <div class="eyebrow">Procedimentos Individualizados</div>
+                <h2>Tratamentos Corporais</h2>
+                <div class="protocol-cards procedure-cards">
+                    <article class="protocol-card">
+                        <div class="protocol-card-image procedure-image" aria-hidden="true"><span>Imagem em breve</span></div>
+                        <div class="protocol-card-body">
+                            <h3>Um Só Corpo</h3>
+                            <p>Um planejamento corporal personalizado que considera seus contornos, sua história e as características do seu corpo.</p>
+                        </div>
+                    </article>
+                    <article class="protocol-card">
+                        <div class="protocol-card-image procedure-image" aria-hidden="true"><span>Imagem em breve</span></div>
+                        <div class="protocol-card-body">
+                            <h3>Harmonização Corporal</h3>
+                            <p>Cuidado com os contornos. Atenção à qualidade da pele. Cada corpo precisa de um planejamento próprio.</p>
+                        </div>
+                    </article>
+                    <article class="protocol-card">
+                        <div class="protocol-card-image procedure-image" aria-hidden="true"><span>Imagem em breve</span></div>
+                        <div class="protocol-card-body">
+                            <h3>Preenchedores corporais</h3>
+                        </div>
+                    </article>
+                    <article class="protocol-card">
+                        <div class="protocol-card-image procedure-image" aria-hidden="true"><span>Imagem em breve</span></div>
+                        <div class="protocol-card-body">
+                            <h3>Bioestimuladores de colágeno</h3>
+                        </div>
+                    </article>
+                    <article class="protocol-card">
+                        <div class="protocol-card-image procedure-image" aria-hidden="true"><span>Imagem em breve</span></div>
+                        <div class="protocol-card-body">
+                            <h3>Ultrassom micro e macrofocado</h3>
+                            <p>Tecnologia Rennova Elleva que utiliza energia ultrassônica concentrada.</p>
+                        </div>
+                    </article>
+                    <article class="protocol-card">
+                        <div class="protocol-card-image procedure-image" aria-hidden="true"><span>Imagem em breve</span></div>
+                        <div class="protocol-card-body">
+                            <h3>Braços</h3>
+                            <p>Uma avaliação que considera os braços como um todo.</p>
+                        </div>
+                    </article>
+                    <article class="protocol-card">
+                        <div class="protocol-card-image procedure-image" aria-hidden="true"><span>Imagem em breve</span></div>
+                        <div class="protocol-card-body">
+                            <h3>Abdômen</h3>
+                        </div>
+                    </article>
+                    <article class="protocol-card">
+                        <div class="protocol-card-image procedure-image" aria-hidden="true"><span>Imagem em breve</span></div>
+                        <div class="protocol-card-body">
+                            <h3>Glúteos</h3>
+                        </div>
+                    </article>
+                    <article class="protocol-card">
+                        <div class="protocol-card-image procedure-image" aria-hidden="true"><span>Imagem em breve</span></div>
+                        <div class="protocol-card-body">
+                            <h3>Interno das Coxas</h3>
+                        </div>
+                    </article>
+                </div>
+                <a class="procedures-link" role="link" aria-disabled="true">Ver todos os procedimentos <span>(em breve)</span></a>
             </div>
         </section>
 
@@ -236,7 +321,7 @@
                     <p>Conheça as possibilidades de tratamento e descubra um planejamento pensado para você.</p>
                 </div>
                 <div>
-                    <button class="button" id="book">Agende sua avaliação</button>
+                    <button class="button booking-button" id="book">Agende sua avaliação</button>
                     <small>Canal de contato em configuração.</small>
                 </div>
             </div>
@@ -260,7 +345,6 @@
                 <nav aria-label="Navegação do rodapé">
                     <a href="#sobre">Sobre</a>
                     <a href="#protocolo">Protocolo</a>
-                    <a href="#tratamentos">Tratamentos</a>
                     <a href="#contato">Contato</a>
                 </nav>
             </div>
@@ -280,65 +364,6 @@
 
     <!-- Scripts de interação -->
     <script>
-        const data = {
-            facial: [
-                ["Harmonização facial", "Uma visão integrada dos contornos, volumes e proporções faciais."],
-                ["Toxina botulínica", "Cuidado com as linhas de expressão, respeitando a naturalidade."],
-                ["Preenchimento labial", "Valorização do contorno, do volume e das proporções dos lábios."],
-                ["Rinomodelação", "Harmonização das proporções do nariz em relação ao perfil facial."],
-                ["Tratamento de sulcos faciais", "Atenção às marcas que se acentuam com o passar do tempo."],
-                ["Bioestimuladores de colágeno", "Cuidado com a firmeza e a qualidade da pele."],
-                ["Ultrassom microfocado", "Tecnologia aplicada ao cuidado facial."]
-            ],
-            corporal: [
-                ["Harmonização corporal", "Uma abordagem integrada para o cuidado com os contornos corporais."],
-                ["Preenchedores corporais", "Valorização dos volumes, contornos e proporções."],
-                ["Bioestimuladores de colágeno", "Cuidado com a firmeza e a qualidade da pele."],
-                ["Ultrassom micro e macrofocado", "Tecnologias que podem integrar o planejamento estético corporal."],
-                ["Braços e abdômen", "Atenção à firmeza, aos contornos e à qualidade da pele."],
-                ["Glúteos e coxas", "Cuidado com a forma, as proporções e as características da pele."]
-            ]
-        };
-
-        // Seleção e exibição dos tratamentos
-        function select(name) {
-            const panel = document.getElementById('t-panel');
-            panel.setAttribute('aria-labelledby', 'tab-' + name);
-
-            panel.replaceChildren(...data[name].map(([title, desc]) => {
-                const item = document.createElement('article');
-                item.className = 't-item';
-
-                const heading = document.createElement('h3');
-                heading.textContent = title;
-
-                const p = document.createElement('p');
-                p.textContent = desc;
-
-                item.append(heading, p);
-                return item;
-            }));
-
-            document.querySelectorAll('.tab').forEach(t => {
-                t.setAttribute('aria-selected', String(t.dataset.show === name));
-            });
-        }
-
-        document.querySelectorAll('[data-show]').forEach(el => {
-            el.addEventListener('click', () => select(el.dataset.show));
-        });
-
-        select('facial');
-
-        document.querySelector('.tabs').addEventListener('keydown', e => {
-            if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
-                const next = document.querySelector('.tab[aria-selected=false]');
-                next.focus();
-                select(next.dataset.show);
-                e.preventDefault();
-            }
-        });
-
         // Menu responsivo
         const menu = document.querySelector('#menu');
         const nav = document.querySelector('#navigation');
@@ -359,7 +384,7 @@
 
         // Entrada sutil dos conteúdos e estado do cabeçalho durante a rolagem
         const revealItems = document.querySelectorAll(
-            '.hero-copy, .hero-grid > div:last-child, .about > div, .values-intro > *, .value, .story-content > *, .method, .faq-grid > *, .contact-inner > *'
+            '.hero-copy, .hero-grid > div:last-child, .about > div, .value, .story-content > *, .faq-grid > *, .contact-inner > *'
         );
 
         if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
